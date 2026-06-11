@@ -1,0 +1,71 @@
+---
+title: "Untitled"
+format: html
+editor: visual
+---
+
+## PGRNseq GRU OMOP Data Measurement Types
+
+Query the PGRNSeq GRU data crossed with vocabulary information from Public BigQuery (bigquery-public-data.cms_synthetic_patient_data_omop) to identify count of measurements
+
+```{r}
+require(bigrquery) # Package for using BigQuery API
+
+billing_group <- Sys.getenv('GOOGLE_PROJECT')
+measurement_concepts_query <- "SELECT measurement_concept_id, count(distinct person_id) as n_persons, count(*) as n_rows FROM `datarepo-887d4fe9.ANVIL_eMERGE_PGRNseq_GRU_20260403_ANV5_202604220713.measurement` group by 1"
+
+tb <- bq_project_query(billing_group, measurement_concepts_query)
+measurement_counts <- bq_table_download(tb, n_max = 20)
+
+```
+
+```{r}
+# Get just the concept_ids from the PGRNseq GRU data above
+vocab <- "SELECT concept_id, concept_code, concept_name FROM `bigquery-public-data.cms_synthetic_patient_data_omop.concept` where concept_id in (3028437, 3027114, 46235174, 3025809, 40786050, 1027485, 37038872, 3027018, 3022192, 3022022, 3007794, 3007070)"
+
+tb2 <- bq_project_query(billing_group, vocab)
+vocab_table <- bq_table_download(tb2)
+```
+
+```{r}
+# Join concept_ids to PGRNseq GRU data
+require(tidyverse)
+measurement_counts %>% 
+  left_join(vocab_table %>% rename_at('concept_id', ~'measurement_concept_id'), by = "measurement_concept_id")
+```
+
+## Histogram of PGRNseq GRU Data Heart Rate Values
+
+```{r}
+hr_values <- "SELECT measurement_concept_id, cast(value_as_number as numeric) as value_as_number FROM `datarepo-887d4fe9.ANVIL_eMERGE_PGRNseq_GRU_20260403_ANV5_202604220713.measurement` where measurement_concept_id in (3027018)"
+tb3 <- bq_project_query(billing_group, hr_values)
+hr_table <- bq_table_download(tb3)
+```
+
+```{r}
+ggplot(hr_table, aes(x = value_as_number)) +
+  geom_histogram(aes(y = after_stat(count/sum(count))), binwidth = 10) + 
+  geom_text(x = 225, y = 0.4, label = paste0("median: ", median(hr_table$value_as_number)), parse = TRUE) +
+  geom_text(x = 225, y = 0.3, label = paste0("mean: ", round(mean(hr_table$value_as_number),2)), parse = TRUE) +
+  geom_text(x = 225, y = 0.2, label = paste0("SD: ", round(sd(hr_table$value_as_number),2)), parse = TRUE) +
+  theme_light() +
+  scale_y_continuous(labels = scales::percent, limits = c(0,0.5)) +
+  labs(x = "Heart Rate (bpm)", y = "Percent of values (%)", title = "Histogram of phv00328627.v1.p1.c3")
+```
+
+```{r}
+hr_values_all_consent <- "SELECT measurement_concept_id, cast(value_as_number as numeric) as value_as_number FROM `datarepo-887d4fe9.ANVIL_eMERGE_PGRNseq_GRU_20260403_ANV5_202604220713.measurement` where measurement_concept_id in (3027018) union all SELECT measurement_concept_id, value_as_number FROM `datarepo-bd09562d.ANVIL_eMERGE_PGRNseq_HMB_20260403_ANV5_202604220723.measurement` where measurement_concept_id in (3027018) union all SELECT measurement_concept_id, value_as_number FROM `datarepo-598c1da0.ANVIL_eMERGE_PGRNseq_DS_DEM_20260403_ANV5_202604220703.measurement` where measurement_concept_id in (3027018)"
+tb4 <- bq_project_query(billing_group, hr_values_all_consent)
+hr_table_all <- bq_table_download(tb4)
+```
+
+```{r}
+ggplot(hr_table_all, aes(x = value_as_number)) +
+  geom_histogram(aes(y = after_stat(count/sum(count))), binwidth = 10) + 
+  geom_text(x = 225, y = 0.4, label = paste0("median: ", median(hr_table_all$value_as_number)), parse = TRUE) +
+  geom_text(x = 225, y = 0.3, label = paste0("mean: ", round(mean(hr_table_all$value_as_number),2)), parse = TRUE) +
+  geom_text(x = 225, y = 0.2, label = paste0("SD: ", round(sd(hr_table_all$value_as_number),2)), parse = TRUE) +
+  theme_light() +
+  scale_y_continuous(labels = scales::percent, limits = c(0,0.5)) +
+  labs(x = "Heart Rate (bpm)", y = "Percent of values (%)", title = "Histogram of phv00328627.v1.p1")
+```
