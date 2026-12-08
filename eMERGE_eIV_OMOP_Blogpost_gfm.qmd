@@ -40,7 +40,7 @@ In the table below, the information available in a public BigQuery project is jo
 ```{r message=FALSE, warning=FALSE}
 measurement_counts |>
   left_join(vocab_table |> rename_at('concept_id', ~'measurement_concept_id'), by = "measurement_concept_id") |>
-  pander()
+  pander(split.tables= Inf)
 ```
 
 ## Histogram of eMERGE eIV GRU Data A1c Values

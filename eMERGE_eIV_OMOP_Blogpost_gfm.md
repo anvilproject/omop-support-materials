@@ -51,18 +51,12 @@ index, Athena <https://athena.ohdsi.org/search-terms/terms/3004410>
 ``` r
 measurement_counts |>
   left_join(vocab_table |> rename_at('concept_id', ~'measurement_concept_id'), by = "measurement_concept_id") |>
-  pander()
+  pander(split.tables= Inf)
 ```
 
-| measurement_concept_id | n_persons | n_rows | concept_code |
-|:----------------------:|:---------:|:------:|:------------:|
-|        3004410         |   13579   | 93946  |    4548-4    |
-
-Table continues below
-
-|       concept_name        |
-|:-------------------------:|
-| Hemoglobin A1c (Glycated) |
+| measurement_concept_id | n_persons | n_rows | concept_code | concept_name |
+|:--:|:--:|:--:|:--:|:--:|
+| 3004410 | 13579 | 93946 | 4548-4 | Hemoglobin A1c (Glycated) |
 
 ## Histogram of eMERGE eIV GRU Data A1c Values
 
