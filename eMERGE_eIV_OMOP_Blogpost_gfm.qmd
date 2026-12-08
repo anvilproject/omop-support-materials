@@ -12,7 +12,7 @@ The goal of this blog post is to query the eMERGE eIV GRU data crossed with voca
 require(bigrquery)
 require(dplyr)
 require(ggplot2)
-require(gt)
+require(pander)
 ```
 
 *This script is meant to be run in the AnVIL Terra environment. In the code below, the billing group is accessed through asking for the Google project associated with the AnVIL Workspace in which the code is run.*
@@ -40,7 +40,7 @@ In the table below, the information available in a public BigQuery project is jo
 ```{r message=FALSE, warning=FALSE}
 measurement_counts |>
   left_join(vocab_table |> rename_at('concept_id', ~'measurement_concept_id'), by = "measurement_concept_id") |>
-  gt()
+  pander()
 ```
 
 ## Histogram of eMERGE eIV GRU Data A1c Values
