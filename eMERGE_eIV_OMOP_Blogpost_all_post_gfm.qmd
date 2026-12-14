@@ -1,10 +1,8 @@
 ---
-title: "Using Data in AnVIL Terra Data Repository (TDR)"
+title: "Navigating Your AnVIL OMOP Datasets"
 format: gfm
 editor: visual
 ---
-
-# Navigating Your AnVIL OMOP Datasets
 
 ***Publicly available OMOP datasets currently on the AnVIL***
 
@@ -23,11 +21,13 @@ To gain access to the eMERGE’s OMOP datasets and an overview of OMOP, please t
 
 Data in OMOP is organized into domain tables and represented by standard codes, called “concepts”. Concepts can represent conditions, observations, measurements, and the list goes on! Each concept has an id (called the “concept_id”) and each concept_id has a unique domain assignment. This domain assignment indicates which domain table a concept will be found in.
 
-To explore concepts in the OMOP vocabulary broadly, users can use Athena: <https://athena.ohdsi.org/search-terms/start> Athena is a point-and-click tool that allows users to search all concepts that are in the OMOP vocabulary. Users may find concepts that are related to their phenotype of interest and use this tool and work with a clinical expert to confirm the concepts of interest are appropriate for use in their analysis.
+To explore concepts in the OMOP vocabulary broadly, users can use Athena: <https://athena.ohdsi.org/search-terms/start> Athena is a point-and-click tool that allows users to search all concepts that are in the OMOP vocabulary.  Users may find concepts that are related to their phenotype of interest this tool and work with a clinical expert to confirm the concepts of interest are appropriate for use in their analysis.
 
 Once users have identified concept_ids of interest, users will be able to perform queries to find records in the OMOP and conduct characterizations. For a detailed overview of concepts and domains, readers may find this section ([4.2.5 Representation of Content Through Concepts](https://ohdsi.github.io/TheBookOfOhdsi/CommonDataModel.html#representation-of-content-through-concepts)) in The Book of OHDSI helpful!
 
 In our blog today, we will show you how to bring vocabulary information into your Terra workspace, find the concept_id associated with Hemoglobin A1c measurements in the eMERGE Network’s eIV GRU dataset, and how to generate a histogram using that data.
+
+If you have questions regarding the blog, please post it in the Github repo and OMOP on! 
 
 ## eMERGE eIV GRU OMOP Data Measurement Types
 

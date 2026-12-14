@@ -1,7 +1,5 @@
-# Using Data in AnVIL Terra Data Repository (TDR)
-
-
 # Navigating Your AnVIL OMOP Datasets
+
 
 ***Publicly available OMOP datasets currently on the AnVIL***
 
@@ -50,9 +48,9 @@ To explore concepts in the OMOP vocabulary broadly, users can use
 Athena: <https://athena.ohdsi.org/search-terms/start> Athena is a
 point-and-click tool that allows users to search all concepts that are
 in the OMOP vocabulary. Users may find concepts that are related to
-their phenotype of interest and use this tool and work with a clinical
-expert to confirm the concepts of interest are appropriate for use in
-their analysis.
+their phenotype of interest this tool and work with a clinical expert to
+confirm the concepts of interest are appropriate for use in their
+analysis.
 
 Once users have identified concept_ids of interest, users will be able
 to perform queries to find records in the OMOP and conduct
@@ -65,6 +63,9 @@ In our blog today, we will show you how to bring vocabulary information
 into your Terra workspace, find the concept_id associated with
 Hemoglobin A1c measurements in the eMERGE Network’s eIV GRU dataset, and
 how to generate a histogram using that data.
+
+If you have questions regarding the blog, please post it in the Github
+repo and OMOP on!
 
 ## eMERGE eIV GRU OMOP Data Measurement Types
 
