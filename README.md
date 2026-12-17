@@ -1,12 +1,13 @@
 # omop-support-materials
 ## Welcome 🎉
 
-This GitHub repository houses the information for AnVIL Clinical Resource support materials.
+This GitHub repository houses AnVIL Clinical Resource support materials for OMOP.
 
-## Blog Posts 💻
+## Blog Posts and Other Resources 💻
 
-| Blog Number | Blog Name                           |
-|-------------|-------------------------------------|
-| 2           | Navigating Your AnVIL OMOP Datasets |
+| Resource | Title and Github location |
+|---|---|
+| [Blog 1](https://anvilproject.org/news/2026/09/17/anvil-launches-omop-support) |  |
+| Blog 2 | [Navigating Your AnVIL OMOP Datasets](Blog 2- Navigating Your AnVIL OMOP Dataset/) |
 
 More information about the [AnVIL Clinical Resource](https://anvilproject.org/learn/anvil-clinical-resource) can be found online at the ACR homepage.
