@@ -1,4 +1,4 @@
-# omop-support-materials
+# AnVIL OMOP Support Materials
 ## Welcome 🎉
 
 This GitHub repository houses AnVIL Clinical Resource support materials for OMOP.
