@@ -31,8 +31,9 @@ runApp("omop-support-materials-shiny_measures/Shiny App 1- eMERGE IV Measurement
 Users must have access to the [eMERGE IV GRU dataset](https://duos.org/studies/4308).
 
 ### Environment
-This works with the default compute profile RStudio environment in the [AnVIL on Terra](https://anvil.terra.bio/). It was tested on `us.gcr.io/broad-dsp-gcr-public/anvil-rstudio-r46:3.23.1`. 
-GOOGLE_PROJECT environment variable with the GCP Project for billing.
+- This works with the default compute profile RStudio environment in the [AnVIL on Terra](https://anvil.terra.bio/). 
+- It was tested on `us.gcr.io/broad-dsp-gcr-public/anvil-rstudio-r46:3.23.1`. 
+- GOOGLE_PROJECT environment variable with the GCP Project for billing.
 
 ### Packages
 require(shiny)
