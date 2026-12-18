@@ -6,6 +6,24 @@ This R Shiny App is intended to be run inside of AnVIL on Terra in an RStudio in
 
 ## Running the app
 
+The following code will download and run the application.
+
+```
+#Ensure requirements are present
+if(!require(shiny)){install.packages("shiny")}
+if(!require(dplyr)){install.packages("dplyr")}
+if(!require(bigrquery)){install.packages("bigrquery")}
+if(!require(DT)){install.packages("DT")}
+if(!require(ggplot2)){install.packages("ggplot2")}
+
+#Get the code from github, extracting only the app
+download.file("https://github.com/anvilproject/omop-support-materials/archive/refs/heads/shiny_measures.zip", "./shiny_measures.zip")
+files = unzip("./shiny_measures.zip",list=TRUE)
+unzip("./shiny_measures.zip", files=files[grepl("omop-support-materials-shiny_measures/Shiny App 1",files$Name),][["Name"]])
+
+#Run the App
+runApp("omop-support-materials-shiny_measures/Shiny App 1- eMERGE IV Measurement Subset/Measurement_Browser/")
+```
 
 ## Requirements
 
@@ -21,4 +39,5 @@ require(shiny)
 require(DT)
 require(dplyr)
 require(bigrquery)
+require(ggplot2)
 

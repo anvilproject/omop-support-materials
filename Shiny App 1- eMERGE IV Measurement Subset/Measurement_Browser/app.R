@@ -11,6 +11,7 @@ require(shiny)
 require(DT)
 require(dplyr)
 require(bigrquery)
+require(ggplot2)
 
 # Define UI for application 
 ui <- fluidPage(
