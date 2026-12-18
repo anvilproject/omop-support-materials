@@ -1,0 +1,279 @@
+concept_id,concept_name,vocabulary_id,concept_code
+3043111,Platelet [Entitic mean volume] in Blood by Automated count,LOINC,32623-1
+3013429,Basophils [#/volume] in Blood by Automated count,LOINC,704-7
+1619025,"Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M",LOINC,98979-8
+3004410,Hemoglobin A1c/Hemoglobin.total in Blood,LOINC,4548-4
+3017732,Neutrophils [#/volume] in Blood,LOINC,26499-4
+3001604,Monocytes [#/volume] in Blood,LOINC,26484-6
+3005719,IgG [Mass/volume] in Serum or Plasma,LOINC,2465-3
+3004501,Glucose [Mass/volume] in Serum or Plasma,LOINC,2345-7
+3024386,Platelet [Entitic mean volume] in Blood by Rees-Ecker,LOINC,776-5
+3043507,Leukocytes [#/area] in Urine sediment by Microscopy low power field,LOINC,45383-7
+3013721,Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma,LOINC,1920-8
+3027597,Bilirubin.direct [Mass/volume] in Serum or Plasma,LOINC,1968-7
+3039919,Specific gravity of Urine by Automated test strip,LOINC,53326-5
+3007461,Platelets [#/volume] in Blood,LOINC,26515-7
+3000483,Glucose [Mass/volume] in Blood,LOINC,2339-0
+3003215,Lymphocytes [#/volume] in Blood by Manual count,LOINC,732-8
+40758903,Hemoglobin [Mass/volume] in Blood by Oximetry,LOINC,55782-7
+3037121,Protein [Mass/volume] in Urine,LOINC,2888-6
+3001582,Protein/Creatinine [Mass Ratio] in Urine,LOINC,2890-2
+3029991,Specific gravity of Urine by Refractometry automated,LOINC,50562-8
+3012516,Albumin [Mass/volume] in Urine,LOINC,1754-1
+3049187,"Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (MDRD)/1.73 sq M among non black population",LOINC,48642-3
+3011904,Phosphate [Mass/volume] in Serum or Plasma,LOINC,2777-1
+3011424,Glucose [Mass/volume] in Blood by Automated test strip,LOINC,2340-8
+3047184,DNA double strand IgG Ab [Units/volume] in Serum,LOINC,33800-4
+3004077,Glucose [Mass/volume] in Capillary blood,LOINC,32016-8
+3024763,Rheumatoid factor [Units/volume] in Serum by Nephelometry,LOINC,15205-8
+3013466,aPTT in Blood by Coagulation assay,LOINC,3173-2
+3051825,Creatinine [Mass/volume] in Blood,LOINC,38483-4
+3028286,Albumin [Mass/volume] in Serum or Plasma by Electrophoresis,LOINC,2862-1
+3008939,Band form neutrophils [#/volume] in Blood by Manual count,LOINC,763-3
+3028026,IgM [Mass/volume] in Serum or Plasma,LOINC,2472-9
+3005013,Prostate Specific Ag Free [Mass/volume] in Serum or Plasma,LOINC,10886-0
+3018251,Fasting glucose [Moles/volume] in Serum or Plasma,LOINC,14771-0
+3018095,Leukocytes [#/volume] in Urine,LOINC,30405-5
+3036086,Jo-1 extractable nuclear Ab [Units/volume] in Serum by Immunoassay,LOINC,35333-4
+3005577,Microalbumin [Mass/time] in 24 hour Urine,LOINC,14956-7
+3027651,Basophils [#/volume] in Blood by Manual count,LOINC,705-4
+3035973,Thyroperoxidase IgG Ab [Units/volume] in Serum or Plasma,LOINC,18332-7
+3046171,Beta 2 glycoprotein 1 IgM Ab [Units/volume] in Serum or Plasma by Immunoassay,LOINC,44449-7
+3029483,DNA double strand Ab [Units/volume] in Serum by Immunoassay,LOINC,32677-7
+3009041,Cardiolipin IgG Ab [Units/volume] in Serum by Immunoassay,LOINC,3181-5
+3025245,SCL-70 extractable nuclear Ab [Units/volume] in Serum by Immunoassay,LOINC,26975-3
+3045440,Sjogrens syndrome-A extractable nuclear Ab [Units/volume] in Serum by Immunoassay,LOINC,33569-5
+3020148,Glutamate decarboxylase 65 Ab [Units/volume] in Serum,LOINC,13926-1
+3017134,Sjogrens syndrome-A extractable nuclear IgG Ab [Units/volume] in Serum by Immunoassay,LOINC,29964-4
+3018658,Beta 2 glycoprotein 1 IgG Ab [Units/volume] in Serum,LOINC,16135-6
+3022548,Glucose [Mass/volume] in Cerebral spinal fluid,LOINC,2342-4
+3039805,Beta 2 glycoprotein 1 Ab [Units/volume] in Serum,LOINC,40456-6
+42529562,Prostate Specific Ag Free [Mass/volume] in Serum or Plasma by Immunoassay,LOINC,83113-1
+40766061,RNA polymerase III Ab [Units/volume] in Serum by Immunoassay,LOINC,63329-7
+3034548,Prostate specific Ag [Mass/volume] in Serum or Plasma by Detection limit <= 0.01 ng/mL,LOINC,35741-8
+3014716,Glucose [Mass/volume] in Serum or Plasma --1 hour post 100 g glucose PO,LOINC,1501-6
+3023694,Leukocytes [#/volume] in Cerebral spinal fluid by Manual count,LOINC,806-0
+3028247,Glucose [Mass/volume] in Serum or Plasma --30 minutes post dose glucose,LOINC,20439-6
+3027457,Glucose [Mass/volume] in Serum or Plasma --3 hours post 100 g glucose PO,LOINC,1530-5
+3010813,Leukocytes [#/volume] in Blood,LOINC,26464-8
+3030260,Glucose [Presence] in Urine by Automated test strip,LOINC,50555-2
+3026156,Glutamate decarboxylase 65 Ab [Moles/volume] in Serum,LOINC,30347-9
+40763517,Insulin Ab [Moles/volume] in Serum,LOINC,60463-7
+3023939,Sjogrens syndrome-A extractable nuclear Ab [Units/volume] in Serum,LOINC,17792-3
+3001263,Smith extractable nuclear IgG Ab [Units/volume] in Serum,LOINC,18323-6
+3019942,Ribonucleoprotein extractable nuclear Ab [Presence] in Serum by Immunoassay,LOINC,5301-7
+40759754,Thyroglobulin IgG Ab [Units/volume] in Serum,LOINC,56635-6
+3016921,Smith extractable nuclear Ab [Units/volume] in Serum,LOINC,11090-8
+40759850,Jo-1 extractable nuclear Ab [Presence] in Serum by Immunoblot,LOINC,56731-3
+3035544,Cardiolipin IgG Ab [Units/volume] in Serum or Plasma,LOINC,8065-5
+3014300,Beta 2 glycoprotein 1 IgM Ab [Units/volume] in Serum,LOINC,16136-4
+3028833,Bilirubin.total [Mass/volume] in Blood,LOINC,42719-5
+3035774,Cholesterol. in Lipoprotein (a) [Mass/volume] in Serum or Plasma,LOINC,35388-8
+3021770,Magnesium [Mass/volume] in Red Blood Cells,LOINC,26746-8
+3017916,Jo-1 extractable nuclear Ab [Titer] in Serum,LOINC,14235-6
+3022217,INR in Platelet poor plasma by Coagulation assay,LOINC,6301-6
+3007070,Cholesterol in HDL [Mass/volume] in Serum or Plasma,LOINC,2085-9
+3021614,Rheumatoid factor [Units/volume] in Serum or Plasma,LOINC,11572-5
+3025547,Thyroglobulin Ab [Units/volume] in Serum or Plasma,LOINC,8098-6
+3019171,Body height Stated,LOINC,3138-5
+3018199,Band form neutrophils [#/volume] in Blood,LOINC,26507-4
+3018097,Albumin [Mass/time] in 24 hour Urine by Electrophoresis,LOINC,6941-9
+3008286,Lipoprotein.beta.subparticle [Entitic length] in Serum or Plasma,LOINC,17782-4
+3045305,Beta 2 glycoprotein 1 IgA Ab [Units/volume] in Serum or Plasma by Immunoassay,LOINC,44447-1
+3013260,Lymphocytes [#/volume] in Body fluid by Manual count,LOINC,6744-7
+3029859,"Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Cystatin C-based formula/1.73 sq M",LOINC,50210-4
+3015688,Rheumatoid factor [Units/volume] in Serum by Immunoassay,LOINC,6928-6
+3025673,Glucose [Mass/volume] in Serum or Plasma --2 hours post 75 g glucose PO,LOINC,1518-0
+3039744,RNA polymerase III Ab [Units/volume] in Serum,LOINC,53893-4
+3016083,Glucose [Mass/volume] in 24 hour Peritoneal dialysis fluid,LOINC,12629-2
+3035463,Body height Estimated,LOINC,8301-4
+3038792,Ribonucleoprotein extractable nuclear Ab [Units/volume] in Serum by Immunoassay,LOINC,51928-0
+3008455,Magnesium [Moles/volume] in Red Blood Cells,LOINC,2597-3
+1619026,"Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine and Cystatin C-based formula (CKD-EPI 2021)/1.73 sq M",LOINC,98980-6
+3033408,Glucose [Mass/volume] in Venous blood,LOINC,41652-9
+3044355,Beta 2 glycoprotein 1 IgG Ab [Units/volume] in Serum or Plasma by Immunoassay,LOINC,44448-9
+3045132,Smith extractable nuclear IgG Ab [Units/volume] in Serum by Immunoassay,LOINC,33564-6
+46235783,"Chloride [Moles/volume] in Serum, Plasma or Blood",LOINC,77138-6
+3037870,Insulin Ab [Units/volume] in Serum,LOINC,8072-1
+3023540,Body height Measured,LOINC,3137-7
+3043359,Sjogrens syndrome-B extractable nuclear Ab [Units/volume] in Serum by Immunoassay,LOINC,45142-7
+3041716,Creatinine [Mass/volume] in Serum or Plasma --baseline,LOINC,40248-7
+3030410,Eosinophils [Presence] in Urine sediment by Wright stain,LOINC,49839-4
+3016543,Leukocytes [#/volume] in Cerebral spinal fluid,LOINC,26465-5
+40764999,"Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI)/1.73 sq M",LOINC,62238-1
+3014737,Glucose [Mass/volume] in Serum or Plasma --3 hours post XXX challenge,LOINC,18342-6
+1176069,Microalbumin [Mass/volume] in Urine by Detection limit <= 3.0 mg/L,LOINC,89999-7
+3034639,Hemoglobin A1c [Mass/volume] in Blood,LOINC,41995-2
+3019198,Lymphocytes [#/volume] in Blood,LOINC,26474-7
+3013603,Prostate specific Ag [Mass/volume] in Serum or Plasma,LOINC,2857-1
+3026300,Glucose [Mass/volume] in Serum or Plasma --2 hours post dose glucose,LOINC,20436-2
+3027114,Cholesterol [Mass/volume] in Serum or Plasma,LOINC,2093-3
+1761709,Cholesterol in LDL [Mass/volume] in Serum by calculation --corrected for Cholesterol.in lipoprotein (little a),LOINC,100733-5
+3014576,Chloride [Moles/volume] in Serum or Plasma,LOINC,2075-0
+3006923,Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma,LOINC,1742-6
+3000330,Specific gravity of Urine by Test strip,LOINC,5811-5
+42868678,Cholesterol non HDL [Moles/volume] in Serum or Plasma,LOINC,70204-3
+3042605,INR in Platelet poor plasma or blood by Coagulation assay,LOINC,38875-1
+3016604,IgE [Mass/volume] in Serum,LOINC,2462-0
+3010300,Glucose [Mass/volume] in Serum or Plasma --1 hour post dose glucose,LOINC,20438-8
+3003282,Leukocytes [#/volume] in Blood by Manual count,LOINC,804-5
+3000620,Complement C3 [Mass/volume] in Serum or Plasma,LOINC,4485-9
+3016293,Bicarbonate [Moles/volume] in Serum or Plasma,LOINC,1963-8
+3021200,Thyroglobulin Ab [Units/volume] in Serum by Radioimmunoassay (RIA),LOINC,5380-1
+3010834,Platelets [#/volume] in Blood by Manual count,LOINC,778-1
+3045961,aPTT saline 1:1 in Platelet poor plasma by Coagulation assay,LOINC,43734-3
+3044242,Glucose [Moles/volume] in Arterial blood,LOINC,39481-7
+3039851,Glucose [Mass/volume] in Serum or Plasma --1.5 hours post XXX challenge,LOINC,40003-6
+3015813,Cardiolipin IgM Ab [Units/volume] in Serum by Immunoassay,LOINC,3182-3
+3016682,Platelets [#/volume] in Plasma by Automated count,LOINC,13056-7
+3030104,"Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (Schwartz)/1.73 sq M",LOINC,50384-7
+3013861,Lipoprotein a [Mass/volume] in Serum or Plasma,LOINC,10835-7
+3016699,Glucose [Mass/volume] in Serum or Plasma --1 hour post 50 g glucose PO,LOINC,1504-0
+3028615,Eosinophils [#/volume] in Blood by Automated count,LOINC,711-2
+3017250,Creatinine [Mass/volume] in Urine,LOINC,2161-8
+3028437,Cholesterol in LDL [Mass/volume] in Serum or Plasma,LOINC,2089-1
+3009508,Creatinine [Moles/volume] in Urine,LOINC,14683-7
+3021737,Glucose [Mass/volume] in Serum or Plasma --2 hours post meal,LOINC,1521-4
+3041024,Glucose [Mass/volume] in Serum or Plasma --30 minutes post XXX challenge,LOINC,40263-6
+3013115,Eosinophils [#/volume] in Blood,LOINC,26449-9
+3027238,Thyroperoxidase Ab [Units/volume] in Serum or Plasma,LOINC,8099-4
+3009932,Eosinophils [#/volume] in Blood by Manual count,LOINC,712-0
+3024128,Bilirubin.total [Mass/volume] in Serum or Plasma,LOINC,1975-2
+3005307,Sjogrens syndrome-B extractable nuclear Ab [Presence] in Serum by Immunoassay,LOINC,5353-8
+3007164,IgA [Mass/volume] in Serum or Plasma,LOINC,2458-8
+3018212,Centromere IgG Ab [Titer] in Serum by Immunofluorescence,LOINC,29966-9
+42529229,Prostate specific Ag [Mass/volume] in Serum or Plasma by Immunoassay,LOINC,83112-3
+3036277,Body height,LOINC,8302-2
+3005787,Glucose [Mass/volume] in Serum or Plasma --15 minutes post XXX challenge,LOINC,12639-1
+3031266,Glucose [Mass/volume] in Arterial blood,LOINC,41651-1
+3006717,Glucose [Mass/volume] in Serum or Plasma --2 hours post 100 g glucose PO,LOINC,1514-9
+40759837,Islet cell 512 Ab [Units/volume] in Serum by Immunoassay,LOINC,56718-0
+3001802,Microalbumin/Creatinine [Mass Ratio] in Urine,LOINC,14959-1
+3033543,Specific gravity of Urine,LOINC,2965-2
+3019150,Specific gravity of Urine by Refractometry,LOINC,5810-7
+3005478,Glucose [Mass/time] in 24 hour Urine,LOINC,2351-5
+3045238,Jo-1 extractable nuclear IgG Ab [Presence] in Serum,LOINC,44332-5
+3038553,Body mass index (BMI) [Ratio],LOINC,39156-5
+3016723,Creatinine [Mass/volume] in Serum or Plasma,LOINC,2160-0
+3019550,Sodium [Moles/volume] in Serum or Plasma,LOINC,2951-2
+3013682,Urea nitrogen [Mass/volume] in Serum or Plasma,LOINC,3094-0
+3013762,Body weight Measured,LOINC,3141-9
+3024561,Albumin [Mass/volume] in Serum or Plasma,LOINC,1751-7
+3000963,Hemoglobin [Mass/volume] in Blood,LOINC,718-7
+3012095,Magnesium [Moles/volume] in Serum or Plasma,LOINC,2601-3
+3028288,Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation,LOINC,13457-7
+3004327,Lymphocytes [#/volume] in Blood by Automated count,LOINC,731-0
+3024929,Platelets [#/volume] in Blood by Automated count,LOINC,777-3
+3044491,Cholesterol non HDL [Mass/volume] in Serum or Plasma,LOINC,43396-1
+3053283,"Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (MDRD)/1.73 sq M among black population",LOINC,48643-1
+46236952,"Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (MDRD)/1.73 sq M",LOINC,77147-7
+3035995,Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma,LOINC,6768-6
+3034485,Albumin/Creatinine [Mass Ratio] in Urine,LOINC,9318-7
+3006576,Bicarbonate [Moles/volume] in Blood,LOINC,1959-6
+3020630,Protein [Mass/volume] in Serum or Plasma,LOINC,2885-2
+3000034,Microalbumin [Mass/volume] in Urine,LOINC,14957-5
+3037081,Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma by With P-5'-P,LOINC,30239-8
+36306178,"Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI)/1.73 sq M among black population",LOINC,88293-6
+3034426,Prothrombin time (PT),LOINC,5902-2
+3037052,Creatinine [Mass/volume] in Urine collected for unspecified duration,LOINC,35674-1
+3027198,Glucose [Mass/volume] in Serum or Plasma --3 hours post dose glucose,LOINC,20437-0
+3014053,Glucose [Mass/volume] in Blood by Test strip manual,LOINC,2341-6
+3037791,Protein/Creatinine [Mass Ratio] in 24 hour Urine,LOINC,13801-6
+3020876,Protein [Mass/time] in 24 hour Urine,LOINC,2889-4
+3032080,INR in Blood by Coagulation assay,LOINC,34714-6
+3027484,Hemoglobin [Mass/volume] in Blood by calculation,LOINC,20509-6
+3034107,Monocytes [#/volume] in Blood by Manual count,LOINC,743-5
+3001784,Prostate Specific Ag Free/Prostate specific Ag.total in Serum or Plasma,LOINC,12841-3
+46235392,Hemoglobin [Mass/volume] in Venous blood by Oximetry,LOINC,76769-9
+3004295,Urea nitrogen [Mass/volume] in Blood,LOINC,6299-2
+3046664,Lipoprotein a [Moles/volume] in Serum or Plasma,LOINC,43583-4
+40762887,Creatinine [Moles/volume] in Blood,LOINC,59826-8
+3029315,Leukocytes [#/volume] in Urine by Automated count,LOINC,51487-7
+3005322,IgE [Units/volume] in Serum or Plasma,LOINC,19113-0
+3017766,Complement C4 [Mass/volume] in Serum or Plasma,LOINC,4498-2
+3025232,Glucose [Mass/volume] in Serum or Plasma --1 hour post XXX challenge,LOINC,12646-6
+3022174,Leukocytes [#/volume] in Body fluid,LOINC,26466-3
+3002417,Prothrombin time (PT) in Blood by Coagulation assay,LOINC,5964-2
+3000099,Nuclear Ab [Units/volume] in Serum by Immunoassay,LOINC,5047-6
+3028461,Complement total hemolytic CH50 [Units/volume] in Serum or Plasma,LOINC,4532-8
+3005031,Microalbumin [Mass/volume] in 24 hour Urine,LOINC,30003-8
+3011705,Protein [Mass/volume] in 24 hour Urine,LOINC,21482-5
+3008960,Albumin [Mass/volume] in 24 hour Urine,LOINC,21059-1
+3000194,Beta 2 glycoprotein 1 IgA Ab [Units/volume] in Serum,LOINC,21108-6
+3041942,Cyclic citrullinated peptide Ab [Units/volume] in Serum,LOINC,53027-9
+3027450,Sjogrens syndrome-B extractable nuclear Ab [Units/volume] in Serum,LOINC,17791-5
+3000845,Glucose [Mass/volume] in Serum or Plasma --2 hours post XXX challenge,LOINC,12610-2
+3017980,Sjogrens syndrome-B extractable nuclear IgG Ab [Units/volume] in Serum by Immunoassay,LOINC,29965-1
+40771922,"Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by based on 1.73 sq M",LOINC,69405-9
+3035511,Protein [Mass/volume] in Urine collected for unspecified duration,LOINC,35663-4
+21494711,Islet cell 512 Ab [Moles/volume] in Serum,LOINC,81155-4
+3045792,Smith extractable nuclear Ab [Units/volume] in Serum by Immunoassay,LOINC,43182-5
+3026071,Glucose [Mass/volume] in Serum or Plasma --1 hour post meal,LOINC,10449-7
+3006916,Magnesium [Mass/volume] in Blood,LOINC,21377-7
+3007332,Glucose [Mass/volume] in Serum or Plasma --1 hour post 75 g glucose PO,LOINC,1507-3
+3027997,Triglyceride [Mass/volume] in Serum or Plasma --fasting,LOINC,3048-6
+3024731,MCV [Entitic mean volume] in Red Blood Cells,LOINC,30428-7
+3011161,Glucose [Mass/volume] in Serum or Plasma --4 hours post dose glucose,LOINC,26541-3
+3025315,Body weight,LOINC,29463-7
+3009118,Cardiolipin IgA Ab [Units/volume] in Serum by Immunoassay,LOINC,5076-5
+3018677,aPTT in Platelet poor plasma by Coagulation assay,LOINC,14979-9
+3006315,Basophils [#/volume] in Blood,LOINC,26444-0
+3009582,Glucose [Mass/volume] in Serum or Plasma --3 hours post 75 g glucose PO,LOINC,1533-9
+3007943,Triglyceride [Mass/volume] in Serum or Plasma by calculation,LOINC,12951-0
+3014568,SCL-70 extractable nuclear Ab [Presence] in Serum,LOINC,8092-9
+3003403,Glucose [Mass/volume] in Pleural fluid,LOINC,2346-5
+3006906,Calcium [Mass/volume] in Serum or Plasma,LOINC,17861-6
+3004629,Glucose [Presence] in Urine by Test strip --2 hours post dose glucose,LOINC,26547-0
+3006893,Glucose [Moles/volume] in Specimen,LOINC,32318-8
+3043998,Sjogrens syndrome-A extractable nuclear IgG Ab [Units/volume] in Serum,LOINC,33610-7
+3037556,Urate [Mass/volume] in Serum or Plasma,LOINC,3084-1
+3037110,Fasting glucose [Mass/volume] in Serum or Plasma,LOINC,1558-6
+3018572,Chloride [Moles/volume] in Blood,LOINC,2069-3
+3009966,Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay,LOINC,18262-6
+3022038,Triglyceride [Mass/volume] in Blood,LOINC,3043-7
+3000905,Leukocytes [#/volume] in Blood by Automated count,LOINC,6690-2
+3035899,Cholesterol in LDL [Mass/volume] in Serum or Plasma ultracentrifugate,LOINC,18261-8
+3001420,Magnesium [Mass/volume] in Serum or Plasma,LOINC,19123-9
+3006999,Ribonucleoprotein extractable nuclear Ab [Units/volume] in Serum,LOINC,29374-6
+3023420,DNA double strand Ab [Units/volume] in Serum,LOINC,5130-0
+3035214,Glucose [Mass/volume] in Urine collected for unspecified duration,LOINC,35662-6
+3013604,Glucose [Mass/volume] in Serum or Plasma --30 minutes post 75 g glucose PO,LOINC,1527-1
+3005673,Hemoglobin A1c/Hemoglobin.total in Blood by HPLC,LOINC,17856-6
+3024762,Glucose [Mass/volume] in Serum or Plasma --8 hours fasting,LOINC,17865-7
+3004049,Lipoprotein.beta [Mass/volume] in Serum or Plasma by calculation,LOINC,9346-8
+3023103,Potassium [Moles/volume] in Serum or Plasma,LOINC,2823-3
+40758908,Lymphocytes [#] in Cerebral spinal fluid by Manual count,LOINC,55787-6
+3005456,Potassium [Moles/volume] in Blood,LOINC,6298-4
+3023599,MCV [Entitic mean volume] in Red Blood Cells by Automated count,LOINC,787-2
+3022192,Triglyceride [Mass/volume] in Serum or Plasma,LOINC,2571-8
+3010645,SCL-70 extractable nuclear Ab [Units/volume] in Serum,LOINC,27416-7
+3004879,Leukocytes [#/volume] in Semen,LOINC,10579-1
+3037492,Cardiolipin IgM Ab [Units/volume] in Serum or Plasma,LOINC,8067-1
+3047171,Jo-1 extractable nuclear IgG Ab [Units/volume] in Serum,LOINC,33571-1
+3030352,Sjogrens syndrome-B extractable nuclear IgG Ab [Units/volume] in Serum,LOINC,33613-1
+36303797,"Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI)/1.73 sq M among non black population",LOINC,88294-4
+3015302,Jo-1 extractable nuclear Ab [Units/volume] in Serum,LOINC,11565-9
+3007034,Glucose [Mass/volume] in 24 hour Urine,LOINC,21305-8
+3013650,Neutrophils [#/volume] in Blood by Automated count,LOINC,751-8
+3033575,Monocytes [#/volume] in Blood by Automated count,LOINC,742-7
+3019210,Glucose [Mass/volume] in Body fluid,LOINC,2344-0
+3034962,Glucose [Mass/volume] in Capillary blood by Glucometer,LOINC,41653-7
+3000285,Sodium [Moles/volume] in Blood,LOINC,2947-0
+3005755,Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma by With P-5'-P,LOINC,1743-4
+3017501,Neutrophils [#/volume] in Blood by Manual count,LOINC,753-4
+3002827,Microalbumin/Creatinine [Mass Ratio] in 24 hour Urine,LOINC,14958-3
+3004119,Hemoglobin [Mass/volume] in Venous blood,LOINC,30350-3
+3020399,Glucose [Mass/volume] in Urine,LOINC,2350-7
+3001775,Smith extractable nuclear Ab [Presence] in Serum by Immunoassay,LOINC,5356-1
+40759656,Thyroglobulin Ab [Units/volume] in Serum or Plasma by Immunoassay,LOINC,56536-6
+3026446,Leukocytes [#/volume] in Body fluid by Manual count,LOINC,6743-9
+3032503,Calcium [Mass/volume] in Blood,LOINC,49765-1
+36660219,Glutamate decarboxylase 65 IgG+IgM Ab [Moles/volume] in Serum by Immunoassay,LOINC,94345-6
+3018887,Neutrophils [#/volume] in Cerebral spinal fluid by Manual count,LOINC,755-9
+3017177,Insulin Ab [Units/volume] in Serum by Radioimmunoassay (RIA),LOINC,5232-4
+3009414,Glucose [Mass/volume] in Serum or Plasma --5 hours post dose glucose,LOINC,26543-9
+3015544,Glucose [Mass/volume] in Peritoneal dialysis fluid,LOINC,12628-4
+40763912,Albumin [Mass/volume] in Serum or Plasma by Bromocresol green (BCG) dye binding method,LOINC,61151-7
+3042793,Prostate specific Ag.protein bound [Mass/volume] in Serum or Plasma,LOINC,33667-7
+3023602,Cholesterol in HDL [Moles/volume] in Serum or Plasma,LOINC,14646-4
+3008804,Glucose [Mass/volume] in Serum or Plasma --1.5 hours post 75 g glucose PO,LOINC,1496-9
