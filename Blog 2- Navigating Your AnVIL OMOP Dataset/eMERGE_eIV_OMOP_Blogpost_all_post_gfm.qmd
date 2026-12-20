@@ -13,7 +13,7 @@ Please find a list of eMERGE’s OMOP datasets below:
 - 🎉**NEW**: The Electronic Medical Records and GEnomics (eMERGE) Network Genomic Risk Assessment (eMERGE) IV under consent GRU ([dbGaP](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003905.v1.p1) \| [harmonization release notes](https://docs.google.com/document/d/1juE3ywhR4KAE6lcHq3ieDKEdLxXhFL63CusTp5xdpgw/edit?tab=t.0#heading=h.17xf443jmggj))
 - eMERGE Network Phase III Clinical Sequencing: eMERGEseq Panel ([dbGaP](https://dbgap.ncbi.nlm.nih.gov/beta/study/phs001616.v2.p2/#study) \| [harmonization release notes](https://docs.google.com/document/d/1SMDxadoCNFcDw3_Fk-M42QJuUrblVIn4LdHkAzkgfkc/edit?tab=t.0))
 - eMERGE Network's Multi-Center Pilot of Pharmacogenetic Sequencing in Clinical Practice ([dbGaP](https://dbgap.ncbi.nlm.nih.gov/beta/study/phs000906.v1.p1/#publicly-available-data) \| [harmonization release notes](https://docs.google.com/document/d/16NzBfbXS-SBEI9d1R-q3Oc6SJ7jrMnXauN0y13H2DyA/edit?tab=t.0))
-- eMERGE Network Phase III: HRC SNV and 1000 Genomes SV Imputed Array Data of 105,000 Participants ([dbGaP](https://dbgap.ncbi.nlm.nih.gov/beta/study/phs000888.v1.p1/#study) \| [harmonization release notes](https://docs.google.com/document/d/1jnNQ_CfpVHQ5uypU8NCWaoaBaRy8Dt1TwOemkF-sTvM/edit?tab=t.0))
+- eMERGE Network Phase III: HRC SNV and 1000 Genomes SV Imputed Array Data of 105,000 Participants ([dbGaP](https://dbgap.ncbi.nlm.nih.gov/study/phs001584.v2.p2/#study) \| [harmonization release notes](https://docs.google.com/document/d/1jnNQ_CfpVHQ5uypU8NCWaoaBaRy8Dt1TwOemkF-sTvM/edit?tab=t.0))
 
 #### Navigating Your OMOP Datasets
 
@@ -91,4 +91,5 @@ ggplot(a1c_table, aes(x = value_as_number)) +
 Data in this blog post can be found on [DUOS](https://duos.org/dataset/DUOS-006459) and on the [AnVIL Terra Data Repository](https://data.terra.bio/snapshots/6412921a-6f41-4efa-9c70-f5d23f1a346a). Access to the data depends on your individual credentials as a user.
 
 #### 
+
 This code and more AnVIL OMOP resources can be found on github at this repo: <https://github.com/anvilproject/omop-support-materials>
